@@ -1,4 +1,6 @@
 from pathlib import Path
+import subprocess
+import sys
 import pandas as pd
 import pytest
 
@@ -72,3 +74,17 @@ def test_validate_numeric_values_flags_non_positive() -> None:
     )
     issues = validate_numeric_ranges(df)
     assert issues == {"invalid_unit_price": 1, "invalid_transaction_qty": 1}
+
+
+def test_direct_pytest_collects_without_python_m() -> None:
+    pytest_exe = Path(sys.executable).with_name("pytest.exe")
+    if not pytest_exe.exists():
+        pytest.skip("pytest.exe not present alongside interpreter")
+    proc = subprocess.run(
+        [str(pytest_exe), "--collect-only", "-q", "tests/test_prepare_data.py"],
+        cwd=Path(__file__).resolve().parents[1],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stdout + proc.stderr
