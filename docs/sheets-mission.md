@@ -112,10 +112,10 @@ Setelah selesai, isi tabel berikut sebagai **patokan verifikasi** saat kamu masu
 
 | Metrik Januari 2023 | Hasil Google Sheets Kamu |
 | :--- | :--- |
-| Jumlah baris transaksi | `17.314` *(cek apakah cocok)* |
-| Total Revenue (Jan 2023) | `[Isi hasilmu]` |
-| Total Unit Terjual (Jan 2023) | `[Isi hasilmu]` |
-| Cabang dengan Revenue Tertinggi (Jan 2023) | `[Isi hasilmu]` |
-| Jam Tersibuk berdasarkan jumlah transaksi (Jan 2023) | `[Isi hasilmu]` |
+| Jumlah baris transaksi | `17.314` |
+| Total Revenue (Jan 2023) | $81,677.74 |
+| Total Unit Terjual (Jan 2023) | 24870 |
+| Cabang dengan Revenue Tertinggi (Jan 2023) | Hell's Kitchen |
+| Jam Tersibuk berdasarkan jumlah transaksi (Jan 2023) | 10 AM |
 
 > **Refleksi singkat sebelum lanjut ke Tahap 2:** Perhatikan bagaimana menyalin rumus untuk 17 ribu baris dan mengatur 3 Pivot Table secara manual mulai terasa memakan waktu—apalagi kalau bulan depan datang data Februari sampai Juni. Di Tahap 2, kita akan melihat bagaimana `pandas` mengerjakan seluruh **149.116 baris** (6 bulan penuh) dalam hitungan detik!

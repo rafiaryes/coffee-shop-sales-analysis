@@ -85,19 +85,20 @@ coffee-shop-sales-analysis/
 
 ## Key Findings & Business Recommendations
 
-> *Note: Complete the analysis in `notebooks/01_coffee_shop_eda.ipynb` first, then replace the placeholders below with your verified results.*
-
 ### Summary Metrics (Jan – Jun 2023)
-- **Total Revenue:** `[Fill after completing analysis]`
-- **Total Transactions / Units Sold:** `[Fill after completing analysis]`
-- **Top Performing Store:** `[Fill after completing analysis]`
-- **Peak Hours:** `[Fill after completing analysis]`
+- **Total Revenue:** `$698,812.33`
+- **Total Transactions / Units Sold:** `149,116` transactions / `214,470` units sold
+- **Top Performing Store:** Hell's Kitchen (`$236,511.17`)
+- **Peak Hours:** `07:00 – 10:59` (peaking consistently at `10:00 AM`)
 
 ### Key Insights
-1. `[Fill after completing analysis]`
-2. `[Fill after completing analysis]`
-3. `[Fill after completing analysis]`
+1. **Strong Growth After February:** Monthly revenue dipped slightly from January to February (reflecting February's shorter 28-day calendar), then grew steadily every month through June 2023.
+2. **Balanced Store Performance:** All three NYC locations performed within a ~3% revenue spread—Hell's Kitchen led total revenue (`$236,511.17`) and transactions (`50,735`), while Lower Manhattan recorded the highest average revenue per row (`$4.81`) and units sold (`71,742`).
+3. **Consistent Morning Rush:** Traffic peaked at `10:00 AM` across every day of the week (`18,545` total transactions), then dropped nearly 50% at `11:00 AM` (`9,766`) and plateaued through `5:00 PM`.
+4. **High-Volume vs. High-Ticket Categories:** `Coffee` (`$269,952.45`) and `Tea` (`$196,405.95`) drove most revenue; `Flavours` sold at high volume (`10,511` units) as a low-priced add-on (`$8,408.80`), whereas `Coffee beans` (`$40,085.25`) and `Branded` (`$13,607.00`) generated strong revenue from fewer units.
+5. **Regular (`Rg`) Leads Volume, Large (`Lg`) Leads Revenue:** Six of the top 10 products by units sold were `Rg` (led by `Earl Grey Rg` at `4,708` units), while six of the top 10 by revenue were `Lg` (led by `Sustainably Grown Organic Lg` at `$21,151.75` and `Dark chocolate Lg` at `$21,006.00`).
 
 ### Business Recommendations
-- `[Fill after completing analysis]`
-- `[Fill after completing analysis]`
+- **Align Staffing & Prep with the Morning Rush (`07:00 – 10:59`):** Schedule peak barista coverage and pre-stock top `Barista Espresso`, `Brewed Chai tea`, and `Lg` cup supplies ahead of the `10:00 AM` rush.
+- **Launch Afternoon Bundles (`12:00 – 17:00`):** Offer drink + `Bakery` (`Scone` / `Pastry`) combo deals during the post-11:00 AM traffic drop to lift afternoon ticket volume.
+- **Train Staff on `Rg` -> `Lg` Upsells & `Flavours` Add-Ons:** Target frequent `Rg` tea buyers with small-margin `Lg` upgrade prompts and syrup `Flavours` cross-sells at checkout.
